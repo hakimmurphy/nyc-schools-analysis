@@ -1,0 +1,7 @@
+jupyter
+pandas
+numpy
+matplotlib
+SQLAlchemy
+psycopg2
+python-dotenv
