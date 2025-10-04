@@ -86,6 +86,11 @@ pip install -r requirements.txt
 
 ---
 
+## 📄 License
+MIT
+
+---
+
 ## 👤 Author
 
 Hakim Murphy
